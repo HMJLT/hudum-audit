@@ -1,0 +1,35 @@
+// Generated file, DON'T EDIT IT
+package "HMJLT/audit"
+
+import {
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn audit(String) -> Report
+
+// Errors
+
+// Types and methods
+#derive(Eq, @json.ToJson)
+pub(all) struct Finding {
+  index : Int32
+  line : Int32
+  column : Int32
+  codepoint : Int32
+  level : String
+  rule : String
+}
+
+#derive(@json.ToJson)
+pub(all) struct Report {
+  scalar_count : Int32
+  mongolian_letters : Int32
+  info_count : Int32
+  review_count : Int32
+  findings : Array[Finding]
+}
+
+// Type aliases
+
+// Traits
