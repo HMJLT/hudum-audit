@@ -1,0 +1,64 @@
+{
+    "scalar_count": 17,
+    "mongolian_letters": 6,
+    "info_count": 4,
+    "review_count": 3,
+    "findings": [
+        {
+            "index": 1,
+            "line": 1,
+            "column": 2,
+            "codepoint": 6155,
+            "level": "info",
+            "rule": "FVS_PRESENT"
+        },
+        {
+            "index": 5,
+            "line": 1,
+            "column": 6,
+            "codepoint": 6158,
+            "level": "info",
+            "rule": "MVS_PRESENT"
+        },
+        {
+            "index": 9,
+            "line": 1,
+            "column": 10,
+            "codepoint": 8239,
+            "level": "info",
+            "rule": "NNBSP_PRESENT"
+        },
+        {
+            "index": 12,
+            "line": 2,
+            "column": 1,
+            "codepoint": 6159,
+            "level": "review",
+            "rule": "FVS_WITHOUT_IMMEDIATE_MONGOLIAN_BASE"
+        },
+        {
+            "index": 13,
+            "line": 2,
+            "column": 2,
+            "codepoint": 57345,
+            "level": "review",
+            "rule": "PRIVATE_USE"
+        },
+        {
+            "index": 14,
+            "line": 2,
+            "column": 3,
+            "codepoint": 1041,
+            "level": "info",
+            "rule": "CYRILLIC_PRESENT"
+        },
+        {
+            "index": 15,
+            "line": 2,
+            "column": 4,
+            "codepoint": 8203,
+            "level": "review",
+            "rule": "INVISIBLE_FORMAT"
+        }
+    ]
+}
